@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VESTRA | Hyper-Local Fashion Rental Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <a class="brand" href="#home">
+        <img class="brand-logo" src="Vestra Logo.png" alt="VESTRA logo">
+        <span class="brand-text">VESTRA</span>
+    </a>
+    <nav class="nav-links">
+        <a href="#discover">Discover</a>
+        <a href="#marketplace">Marketplace</a>
+        <a href="#wear-score">Wear Score</a>
+        <a href="#partners">For Boutiques</a>
+        <a href="#dashboard">Dashboard</a>
+    </nav>
+    <a class="nav-cta" href="#marketplace">Book an Outfit</a>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="hero-copy">
+            <p class="eyebrow">Hyper-local fashion rental marketplace</p>
+            <h1>Discover rental outfits from nearby boutiques, designers, and curated wardrobes.</h1>
+            <p class="hero-description">
+                VESTRA helps customers find occasionwear by city and date, verify outfit condition with Wear Score,
+                and book with boutique pickup or local delivery.
+            </p>
+            <div class="hero-actions">
+                <a class="primary-button" href="#discover">Start exploring</a>
+                <a class="secondary-button" href="#partners">Become a partner</a>
+            </div>
+            <ul class="hero-metrics">
+                <li><strong>26</strong><span>pilot boutiques shortlisted</span></li>
+                <li><strong>4.8/5</strong><span>average Wear Score preview</span></li>
+                <li><strong>3 cities</strong><span>prototype-ready coverage</span></li>
+            </ul>
+        </div>
+
+        <aside class="search-panel" id="discover">
+            <div class="panel-header">
+                <p>Search nearby rentals</p>
+                <span>Live availability prototype</span>
+            </div>
+            <form id="search-form" class="search-form">
+                <label>
+                    City
+                    <select id="city">
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                    </select>
+                </label>
+                <label>
+                    Event date
+                    <input id="event-date" type="date">
+                </label>
+                <label>
+                    Occasion
+                    <select id="occasion">
+                        <option value="All">All occasions</option>
+                        <option value="Wedding">Wedding</option>
+                        <option value="Festival">Festival</option>
+                        <option value="College">College</option>
+                        <option value="Corporate">Corporate</option>
+                    </select>
+                </label>
+                <label>
+                    Budget
+                    <select id="budget">
+                        <option value="All">Any budget</option>
+                        <option value="1200">Up to Rupees 1,200</option>
+                        <option value="2000">Up to Rupees 2,000</option>
+                        <option value="3500">Up to Rupees 3,500</option>
+                    </select>
+                </label>
+                <label>
+                    Fulfilment
+                    <select id="fulfilment">
+                        <option value="All">Pickup or delivery</option>
+                        <option value="Delivery">Delivery only</option>
+                        <option value="Pickup">Pickup only</option>
+                    </select>
+                </label>
+                <button class="primary-button" type="submit">Check availability</button>
+            </form>
+            <p id="search-result" class="search-result">
+                Search by city and date to preview live listings from local fashion partners.
+            </p>
+        </aside>
+    </section>
+
+    <section class="trust-strip">
+        <div>
+            <p class="trust-label">Why VESTRA wins trust</p>
+            <h2>Built for a market that still runs on calls, screenshots, and manual calendars.</h2>
+        </div>
+        <div class="trust-grid">
+            <article>
+                <h3>Real-time date matching</h3>
+                <p>Customers see what is actually available in their city before they visit or message a store.</p>
+            </article>
+            <article>
+                <h3>Wear Score transparency</h3>
+                <p>Each listing shows outfit condition, previous rentals, and quality-check history.</p>
+            </article>
+            <article>
+                <h3>Partner-first aggregation</h3>
+                <p>VESTRA helps neighborhood boutiques go digital instead of competing against them.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="section-heading">
+            <p class="eyebrow">How it works</p>
+            <h2>A simple rental flow for customers and boutique partners.</h2>
+        </div>
+        <div class="step-grid">
+            <article class="step-card">
+                <span>01</span>
+                <h3>Search by city and event date</h3>
+                <p>Filter inventory for weddings, festivals, college events, and corporate occasions.</p>
+            </article>
+            <article class="step-card">
+                <span>02</span>
+                <h3>Compare boutiques and Wear Scores</h3>
+                <p>Review outfit condition, pricing, location, and fulfilment option before you book.</p>
+            </article>
+            <article class="step-card">
+                <span>03</span>
+                <h3>Reserve with pickup or delivery</h3>
+                <p>Confirm your rental and receive clear return guidance, support, and boutique details.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="marketplace" class="marketplace">
+        <div class="section-heading">
+            <p class="eyebrow">Marketplace preview</p>
+            <h2>Live-ready listings from local boutiques and emerging designers.</h2>
+        </div>
+        <div id="listing-grid" class="listing-grid">
+            <article class="listing-card" data-city="Mumbai" data-occasion="Wedding" data-budget="3200" data-fulfilment="Delivery">
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80" alt="Ivory bridal lehenga">
+                <div class="listing-body">
+                    <div class="listing-topline">
+                        <span class="pill">Wedding</span>
+                        <span class="wear-score">Wear Score 4.9</span>
+                    </div>
+                    <h3>Ivory Zardozi Lehenga</h3>
+                    <p class="listing-meta">Noor Boutique | Mumbai | Delivery in 3 hrs</p>
+                    <p class="listing-price">Rupees 3,200 <span>for 3-day rental</span></p>
+                    <ul class="listing-details">
+                        <li>Size set: S / M / L</li>
+                        <li>Last quality check: 12 Apr 2026</li>
+                        <li>7 previous rentals</li>
+                    </ul>
+                    <button class="card-button" onclick="bookItem('Ivory Zardozi Lehenga', 'Noor Boutique')">Book now</button>
+                </div>
+            </article>
+
+            <article class="listing-card" data-city="Pune" data-occasion="Festival" data-budget="1800" data-fulfilment="Pickup">
+                <img src="https://images.unsplash.com/photo-1583391733981-8496fda5e208?auto=format&fit=crop&w=900&q=80" alt="Festive sharara set">
+                <div class="listing-body">
+                    <div class="listing-topline">
+                        <span class="pill">Festival</span>
+                        <span class="wear-score">Wear Score 4.7</span>
+                    </div>
+                    <h3>Mirrorwork Sharara Set</h3>
+                    <p class="listing-meta">Riwaayat Studio | Pune | Pickup today</p>
+                    <p class="listing-price">Rupees 1,800 <span>for 2-day rental</span></p>
+                    <ul class="listing-details">
+                        <li>Size set: M / L</li>
+                        <li>Last quality check: 10 Apr 2026</li>
+                        <li>4 previous rentals</li>
+                    </ul>
+                    <button class="card-button" onclick="bookItem('Mirrorwork Sharara Set', 'Riwaayat Studio')">Book now</button>
+                </div>
+            </article>
+
+            <article class="listing-card" data-city="Bengaluru" data-occasion="Corporate" data-budget="1200" data-fulfilment="Delivery">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Structured western co-ord set">
+                <div class="listing-body">
+                    <div class="listing-topline">
+                        <span class="pill">Corporate</span>
+                        <span class="wear-score">Wear Score 4.8</span>
+                    </div>
+                    <h3>Structured Ivory Co-ord</h3>
+                    <p class="listing-meta">Atelier 29 | Bengaluru | Delivery tomorrow</p>
+                    <p class="listing-price">Rupees 1,200 <span>for 2-day rental</span></p>
+                    <ul class="listing-details">
+                        <li>Size set: XS / S / M</li>
+                        <li>Last quality check: 13 Apr 2026</li>
+                        <li>3 previous rentals</li>
+                    </ul>
+                    <button class="card-button" onclick="bookItem('Structured Ivory Co-ord', 'Atelier 29')">Book now</button>
+                </div>
+            </article>
+
+            <article class="listing-card" data-city="Mumbai" data-occasion="College" data-budget="900" data-fulfilment="Pickup">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="College event fusion outfit">
+                <div class="listing-body">
+                    <div class="listing-topline">
+                        <span class="pill">College</span>
+                        <span class="wear-score">Wear Score 4.6</span>
+                    </div>
+                    <h3>Fusion Fest Draped Set</h3>
+                    <p class="listing-meta">Loop Closet | Mumbai | Pickup within 1 hr</p>
+                    <p class="listing-price">Rupees 900 <span>for 1-day rental</span></p>
+                    <ul class="listing-details">
+                        <li>Size set: S / M</li>
+                        <li>Last quality check: 11 Apr 2026</li>
+                        <li>11 previous rentals</li>
+                    </ul>
+                    <button class="card-button" onclick="bookItem('Fusion Fest Draped Set', 'Loop Closet')">Book now</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="wear-score" class="wear-score-section">
+        <div class="section-heading">
+            <p class="eyebrow">Signature trust layer</p>
+            <h2>The Wear Score makes outfit condition visible before booking.</h2>
+        </div>
+        <div class="wear-layout">
+            <div class="wear-panel">
+                <h3>What the score includes</h3>
+                <ul>
+                    <li>Fabric and embellishment condition</li>
+                    <li>Stain, tear, and repair inspection</li>
+                    <li>Number of previous rentals</li>
+                    <li>Most recent cleaning and quality-check date</li>
+                </ul>
+            </div>
+            <div class="wear-scale">
+                <div class="score-ring">
+                    <span>4.8</span>
+                    <small>average score</small>
+                </div>
+                <div class="scale-card">
+                    <p><strong>4.8 - 5.0</strong> Premium condition</p>
+                    <p><strong>4.4 - 4.7</strong> Light wear, excellent finish</p>
+                    <p><strong>4.0 - 4.3</strong> Visible wear, rental-ready</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="occasion-section">
+        <div class="section-heading">
+            <p class="eyebrow">Event-based discovery</p>
+            <h2>Collections designed for how people actually rent.</h2>
+        </div>
+        <div class="occasion-grid">
+            <article>
+                <h3>Wedding guest edits</h3>
+                <p>Statement lehengas, designer sarees, reception gowns, and coordinated family looks.</p>
+            </article>
+            <article>
+                <h3>Festive dressing</h3>
+                <p>Shararas, anarkalis, and festive fusionwear for Diwali, Eid, Navratri, and more.</p>
+            </article>
+            <article>
+                <h3>College and culture</h3>
+                <p>Budget-friendly looks for fresher events, cultural festivals, and farewell functions.</p>
+            </article>
+            <article>
+                <h3>Corporate occasions</h3>
+                <p>Polished westernwear and occasion styling for launches, panels, and work celebrations.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="partners" class="partner-section">
+        <div class="section-heading">
+            <p class="eyebrow">For boutiques and designers</p>
+            <h2>Go digital without changing how your store works.</h2>
+        </div>
+        <div class="partner-layout">
+            <div class="partner-copy">
+                <p>
+                    VESTRA is an aggregation platform, not an inventory owner. Partners keep control of pricing,
+                    stock, and fulfilment while gaining discovery, booking management, and demand visibility.
+                </p>
+                <ul class="partner-benefits">
+                    <li>Upload inventory and blackout unavailable dates</li>
+                    <li>Manage bookings from one boutique dashboard</li>
+                    <li>Reach nearby customers already searching by occasion</li>
+                    <li>Track earnings and popular styles</li>
+                </ul>
+                <button class="secondary-button" onclick="showPartnerMessage()">Become a partner</button>
+                <p id="partner-message" class="partner-message"></p>
+            </div>
+            <div class="partner-card">
+                <h3>Launch pilot goals</h3>
+                <ul>
+                    <li>20-30 boutiques in one pilot city</li>
+                    <li>15-25% commission on each rental</li>
+                    <li>Boutique pickup and local delivery support</li>
+                    <li>Campus ambassadors and local fashion showcases</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="dashboard" class="dashboard-section">
+        <div class="section-heading">
+            <p class="eyebrow">Boutique dashboard</p>
+            <h2>A lightweight control center for partners.</h2>
+        </div>
+        <div class="dashboard-grid">
+            <article class="dashboard-card">
+                <p class="dashboard-label">Today</p>
+                <h3>12 active bookings</h3>
+                <span>3 pickups | 9 deliveries</span>
+            </article>
+            <article class="dashboard-card">
+                <p class="dashboard-label">Inventory health</p>
+                <h3>86% date sync accuracy</h3>
+                <span>2 listings need manual updates</span>
+            </article>
+            <article class="dashboard-card">
+                <p class="dashboard-label">Demand signal</p>
+                <h3>Weddingwear is trending</h3>
+                <span>+28% search interest this week</span>
+            </article>
+        </div>
+    </section>
+
+    <section class="policy-section">
+        <div class="section-heading">
+            <p class="eyebrow">Trust and operations</p>
+            <h2>The policies customers need before they rent.</h2>
+        </div>
+        <div class="policy-grid">
+            <article>
+                <h3>Cleaning and hygiene</h3>
+                <p>Every listed outfit is cleaned and quality-checked before it becomes available again.</p>
+            </article>
+            <article>
+                <h3>Damage responsibility</h3>
+                <p>Vendor agreements define repair, deposit, and liability rules for transparent dispute handling.</p>
+            </article>
+            <article>
+                <h3>Returns and support</h3>
+                <p>Customers receive pickup or drop-off instructions, rental reminders, and local support contact.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-brand">
+        <img class="footer-logo" src="Vestra Logo.png" alt="VESTRA logo">
+        <div>
+            <h3>VESTRA</h3>
+            <p>Organizing India's local fashion rental market through discovery, trust, and digital coordination.</p>
+        </div>
+    </div>
+    <div class="footer-links">
+        <a href="#marketplace">Browse outfits</a>
+        <a href="#partners">List your boutique</a>
+        <a href="#wear-score">Wear Score</a>
+    </div>
+    <p class="footer-copy">Copyright 2026 VESTRA. Prototype concept for a hyper-local fashion rental startup.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
